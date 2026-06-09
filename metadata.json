@@ -1,0 +1,9 @@
+{
+  "name": "AgriSphere AI",
+  "description": "An AI-powered intelligent agriculture ecosystem designed for farmers, cooperatives, agribusinesses, researchers, and financial institutions.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
